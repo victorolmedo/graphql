@@ -1,0 +1,15 @@
+# Bytecode
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos de entorno (credenciales, etc.)
+.env
+.env.*
+
+# Archivos de IDE
+.idea/
+.vscode/
